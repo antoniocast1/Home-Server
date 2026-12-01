@@ -28,25 +28,27 @@ I started using the server for personal cloud services, including **Immich** for
 
 ## Photos
 
-_Add photos of the project here. Replace the example paths below with your image files._
-
-### The laptop before the upgrade
-
-![The laptop before the hardware upgrade](images/laptop-before.jpg)
-
-### SSD and RAM upgrade
-
-![The 1 TB SSD and RAM module](images/ssd-and-ram.jpg)
-
 ### Ubuntu Server and CasaOS
 
-![CasaOS dashboard running on the home server](casaos.png)
+CasaOS dashboard running on the home server
+
+<img width="2560" height="1440" alt="CasaOS" src="https://github.com/user-attachments/assets/84cae918-4c15-4d53-8e1a-dbca2616295b" />
+
 
 ### Self-hosted services
 
-![Immich photo library running on the server](immich.png)
+Immich photo library running on the server
 
-![Syncthing running on the server](syncthing.png)
+<img width="2560" height="1440" alt="Immich" src="https://github.com/user-attachments/assets/41ff9bf3-a285-405e-bb98-19edc5c87505" />
+
+
+
+
+Syncthing running on the server
+
+<img width="2560" height="1440" alt="Syncthing" src="https://github.com/user-attachments/assets/08740866-7354-45d2-ae08-1b9c38f27505" />
+
+
 
 ## What I Learned
 
