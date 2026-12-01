@@ -40,13 +40,13 @@ _Add photos of the project here. Replace the example paths below with your image
 
 ### Ubuntu Server and CasaOS
 
-![CasaOS dashboard running on the home server](images/casaos.png)
+![CasaOS dashboard running on the home server](casaos.png)
 
 ### Self-hosted services
 
-![Immich photo library running on the server](images/immich.png)
+![Immich photo library running on the server](immich.png)
 
-![Syncthing running on the server](images/syncthing.png)
+![Syncthing running on the server](syncthing.png)
 
 ## What I Learned
 
