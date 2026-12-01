@@ -52,6 +52,7 @@ _Add photos of the project here. Replace the example paths below with your image
 
 This project gave me hands-on experience repurposing hardware, installing and configuring a Linux server, and running self-hosted applications. It also helped me explore how services like photo backup and file synchronization can be hosted on a small home server.
 
+<!--
 ## Possible Next Steps
 
 - Document how to access the services from devices on the home network.
@@ -68,3 +69,4 @@ For a useful project gallery, consider including:
 - A screenshot of the CasaOS dashboard
 - Screenshots of Immich and Syncthing (hide personal information and private network details)
 - A simple diagram showing the laptop server and the devices that connect to it
+-->
